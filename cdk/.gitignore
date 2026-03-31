@@ -1,0 +1,22 @@
+*.js
+!jest.config.js
+*.d.ts
+node_modules
+dist/
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+
+# CDK context (contains account-specific data)
+cdk.context.json
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
